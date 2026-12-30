@@ -1,0 +1,6 @@
+{
+  "name": "CRICKET CLUB 360",
+  "description": "Train. Play. Connect. Become a Champion. Digital cricket academy platform for CMR School, Kundapally featuring Player, Coach, and Admin dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
